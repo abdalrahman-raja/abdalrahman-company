@@ -54,7 +54,7 @@ export default function Navbar() {
           <Link href="/" className="flex items-center gap-3 group">
             <div className={`w-12 h-12 rounded-xl overflow-hidden shadow-md flex items-center justify-center border transition-all duration-300 ${scrolled || !isHome ? "bg-white border-amber-200" : "bg-white/10 border-white/20"}`}>
               <img
-                src="https://d.top4top.io/p_38524r18l1.jpg"
+                src="/logo-icon.jpg"
                 alt="شعار الغامدي للحلول التمويلية"
                 className="w-10 h-10 object-contain"
               />

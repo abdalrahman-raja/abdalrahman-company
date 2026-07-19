@@ -24,7 +24,7 @@ export default function Footer() {
           <div className="lg:col-span-1">
             <div className="flex items-center gap-3 mb-5">
               <div className="w-12 h-12 rounded-xl bg-white/10 border border-amber-400/20 flex items-center justify-center">
-                <img src="https://d.top4top.io/p_38524r18l1.jpg" alt="الشعار" className="w-9 h-9 object-contain" />
+                <img src="/logo-icon.jpg" alt="الشعار" className="w-9 h-9 object-contain" />
               </div>
               <div>
                 <div className="font-bold text-base text-white" style={{ fontFamily: "'Cairo', sans-serif" }}>عبد الرحمن الغامدي</div>

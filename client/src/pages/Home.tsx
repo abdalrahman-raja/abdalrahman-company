@@ -107,7 +107,7 @@ export default function Home() {
         {/* Background Image */}
         <div className="absolute inset-0">
           <img
-            src="/manus-storage/hero-finance_f4265773.jpg"
+            src="/images/hero-finance.jpg"
             alt="الغامدي للحلول التمويلية"
             className="w-full h-full object-cover"
           />
@@ -295,7 +295,7 @@ export default function Home() {
         style={{ background: "oklch(0.28 0.08 145)" }}
       >
         <div className="absolute inset-0 opacity-10">
-          <img src="/manus-storage/services-bg_224414c9.jpg" alt="" className="w-full h-full object-cover" />
+          <img src="/images/services-bg.jpg" alt="" className="w-full h-full object-cover" />
         </div>
         <div className="absolute inset-0 bg-gradient-to-b from-green-950/30 to-green-950/60" />
 
@@ -553,7 +553,7 @@ export default function Home() {
       {/* ===== CTA SECTION ===== */}
       <section className="py-20 brand-gradient relative overflow-hidden">
         <div className="absolute inset-0 opacity-5">
-          <img src="/manus-storage/services-bg_224414c9.jpg" alt="" className="w-full h-full object-cover" />
+          <img src="/images/services-bg.jpg" alt="" className="w-full h-full object-cover" />
         </div>
         <div className="container relative z-10 text-center">
           <h2
