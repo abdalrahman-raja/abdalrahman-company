@@ -113,7 +113,7 @@ export default function Services() {
       {/* Hero */}
       <section className="pt-32 pb-20 brand-gradient relative overflow-hidden">
         <div className="absolute inset-0 opacity-10">
-          <img src="/manus-storage/services-bg_224414c9.jpg" alt="" className="w-full h-full object-cover" />
+          <img src="/images/services-bg.jpg" alt="" className="w-full h-full object-cover" />
         </div>
         <div className="container relative z-10 text-center">
           <h1 className="text-4xl md:text-5xl font-black text-white mb-6" style={{ fontFamily: "'Cairo', sans-serif" }}>

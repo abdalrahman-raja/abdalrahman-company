@@ -41,7 +41,7 @@ export default function About() {
       {/* Hero */}
       <section className="pt-32 pb-20 brand-gradient relative overflow-hidden">
         <div className="absolute inset-0 opacity-10">
-          <img src="/manus-storage/about-finance_08b004af.jpg" alt="" className="w-full h-full object-cover" />
+          <img src="/images/about-finance.jpg" alt="" className="w-full h-full object-cover" />
         </div>
         <div className="container relative z-10 text-center">
           <div className="inline-flex items-center gap-2 bg-amber-500/20 border border-amber-400/30 rounded-full px-4 py-2 mb-6">
@@ -85,7 +85,7 @@ export default function About() {
             >
               <div className="relative rounded-3xl overflow-hidden shadow-2xl">
                 <img
-                  src="/manus-storage/about-finance_08b004af.jpg"
+                  src="/images/about-finance.jpg"
                   alt="من نحن"
                   className="w-full h-80 object-cover"
                 />
